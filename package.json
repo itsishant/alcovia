@@ -1,0 +1,13 @@
+{
+  "name": "alcovia",
+  "private": true,
+  "workspaces": [
+    "app",
+    "backend"
+  ],
+  "scripts": {
+    "backend": "npm run dev --workspace=backend",
+    "app": "npm run start --workspace=app",
+    "install:all": "npm install"
+  }
+}

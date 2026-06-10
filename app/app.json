@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Alcovia",
+    "slug": "alcovia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    }
+  }
+}
